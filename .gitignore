@@ -1,34 +1,24 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Generated dataset (synthetic MRI volumes, ~476 MB) -- regenerate with:
-#   python -m fedmed.prepare_data
-backend/data/
+node_modules
+dist
+dist-ssr
+*.local
 
-# Trained checkpoints and run artifacts
-backend/models/
-backend/logs/
-
-# TLS material -- NEVER commit private keys or the CA
-backend/certs/
-*.key
-*.pem
-*.p12
-
-# Node
-node_modules/
-frontend/dist/
-frontend/.vite/
-
-# Editor / OS
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
 .DS_Store
-.idea/
-.vscode/
-*.swp
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
